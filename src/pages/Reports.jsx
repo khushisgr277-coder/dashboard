@@ -1,0 +1,5 @@
+import React from 'react';
+import PlaceholderPage from '../components/PlaceholderPage';
+
+const Reports = () => <PlaceholderPage title="Reports & Insights" />;
+export default Reports;
